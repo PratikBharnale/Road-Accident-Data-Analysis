@@ -17,6 +17,10 @@ An end-to-end Data Analytics project analyzing 5,000 road accident records from 
 - Total Fatalities: 1,643
 - Average Estimated Speed: 64.03 km/h
 
+## Power BI Dashboard
+
+![Road Accident Dashboard](Documentation/Road_Accident_Dashboard.png)
+
 ## Project Features
 - Data Cleaning and Preparation
 - Exploratory Data Analysis
