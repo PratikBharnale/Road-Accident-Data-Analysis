@@ -19,7 +19,7 @@ An end-to-end Data Analytics project analyzing 5,000 road accident records from 
 
 ## Power BI Dashboard
 
-![Road Accident Dashboard](Documentation/Road_Accident_Dashboard.png)
+![Road Accident Dashboard](Documentation/Road_Accident_Dashboard.png.png)
 
 ## Project Features
 - Data Cleaning and Preparation
